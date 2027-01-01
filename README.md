@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/dhanainaitik/leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/dhanainaitik/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/dhanainaitik/leetcode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/dhanainaitik/leetcode/tree/master/0053-maximum-subarray) |
 | [0084-largest-rectangle-in-histogram](https://github.com/dhanainaitik/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/dhanainaitik/leetcode/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/dhanainaitik/leetcode/tree/master/0088-merge-sorted-array) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/dhanainaitik/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/dhanainaitik/leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/dhanainaitik/leetcode/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/dhanainaitik/leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/dhanainaitik/leetcode/tree/master/0191-number-of-1-bits) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/dhanainaitik/leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/dhanainaitik/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/dhanainaitik/leetcode/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/dhanainaitik/leetcode/tree/master/0085-maximal-rectangle) |
 | [0338-counting-bits](https://github.com/dhanainaitik/leetcode/tree/master/0338-counting-bits) |
